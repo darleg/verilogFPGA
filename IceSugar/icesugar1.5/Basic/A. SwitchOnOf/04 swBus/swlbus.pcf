@@ -1,0 +1,10 @@
+# ------------ LEDs -----------------------------------------------------------
+set_io --warn-no-port led[0] 45  # output
+set_io --warn-no-port led[1] 43  # output
+set_io --warn-no-port led[2] 38  # output
+set_io --warn-no-port led[3] 36  # output
+set_io --warn-no-port led[4] 46  # output
+set_io --warn-no-port led[5] 44  # output
+set_io --warn-no-port led[6] 42  # output
+set_io --warn-no-port led[7] 37  # output
+
