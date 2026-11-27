@@ -1,0 +1,21 @@
+set_io CLK    35
+
+# PMOD 2 with LED PMOD
+set_io LED[0] 45
+set_io LED[1] 43
+set_io LED[2] 38
+set_io LED[3] 36
+set_io LED[4] 46
+set_io LED[5] 44
+set_io LED[6] 42
+set_io LED[7] 37
+
+# PMOD 3 with switch pmod
+set_io SW[0]  34 
+set_io SW[1]  31
+set_io SW[2]  27
+set_io SW[3]  25
+set_io SW[4]  32
+set_io SW[5]  26
+set_io SW[6]  28
+set_io SW[7]  23
